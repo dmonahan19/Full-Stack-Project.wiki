@@ -1,8 +1,8 @@
-Welcome to the Picturest wiki!
+Welcome to the Pixtrest wiki!
 
-# Picturest Design Documents
+# Pixtrest Design Documents
 
-[Picturest Live]()
+[Pixtrest Live]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
