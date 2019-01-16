@@ -15,10 +15,10 @@ Picturest, a Pinterest clone, is a social media application that allows users to
   + profiles display boards, pins, and followers 
 
 ### 4. Boards and Pins (01/27/2019, 2 days)
-  + users can create, edit and delete boards and pins
+  + users can create, edit and delete their own boards and pins
   + renders show page when you click on a pin or board
   + boards are made up of pins
-  + pins are not made up of boards
+  + when you save a pin it must go to a board when you upload a pin
   + each pin links back to the website it came from
   + board makes suggestions of pins to add based on your title
 
