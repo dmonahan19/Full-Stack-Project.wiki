@@ -19,9 +19,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    |                                |
 | `description`        | text      |                                |
-| `image_file_name`    | string    | not null                       |
-| `image_content_type` | string    | not null                       |
-| `image_content_size` | string    | not null                       |
+| `pin_url`            | string    | not null                       |
 | `url`                | string    |                                |   
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `board_id`           | integer   | not null, indexed, foreign key |
