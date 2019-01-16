@@ -56,7 +56,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `:user_id, unique: true`
++ index on `:user_id
 + index on `:follower_id
 + add_index :follows, :user_id
 + add_index :follows, :follower_id
