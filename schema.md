@@ -24,11 +24,14 @@
 | `image_content_size` | string    | not null                       |
 | `url`                | string    |                                |   
 | `user_id`            | integer   | not null, indexed, foreign key |
+| `board_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
++ `board_id` references `board`
 + index on `user_id`
++ index on `board_id`
   
 ## `boards`
 | column name       | data type | details                        |
