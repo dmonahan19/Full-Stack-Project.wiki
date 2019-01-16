@@ -2,7 +2,7 @@ Welcome to the Picturest wiki!
 
 # Picturest Design Documents
 
-[Bluebird Live]()
+[Picturest Live]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
