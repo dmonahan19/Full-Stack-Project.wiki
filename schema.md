@@ -48,16 +48,16 @@
 + index on `:user_id, unique: true`
 + index on `:pin_id
 
-## `follow`
+## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `follower_id`     | integer   | not null, indexed, foreign key |
-| `following_id`    | integer   | not null, indexed, foreign key |           
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `follower_id`     | integer   | not null, indexed, foreign key |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `:user_id, unique: true`
-+ index on `:pin_id
-+ add_index :follows, :following_id
++ index on `:follower_id
++ add_index :follows, :user_id
 + add_index :follows, :follower_id
-+ add_index :follows, [:following_id, :follower_id], unique: true
++ add_index :follows, [:user_id, :follower_id], unique: true
