@@ -41,7 +41,7 @@
 + `user_id` references `users`  
 + index on `:user_id, unique: true`
 
-## `joinsPinsAndBoards`
+## `PinBoards`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `pin_id`          | integer   | not null, indexed, foreign key |
@@ -49,19 +49,18 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ add_index :follows, :pin_id
-+ add_index :follows, :board_id
++ add_index :PinBoard, :pin_id
++ add_index :PinBoard, :board_id
 
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `following_type
-| `following_id`    | integer   | not null, indexed, foreign key |
+| `following_type`  | string    | foreign key                    |
+| `following_id`    | integer   | foreign key                    |
 | `user_id`         | integer   | not null, indexed, foreign key |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `:following_id
-+ index on `:follower_id
-following type and followingid are polymorphic association
++ index on :user_id
++ following_type and following_id are polymorphic association
 + add_index :follows, [:following_id, :following_type, :user_id], unique: true
