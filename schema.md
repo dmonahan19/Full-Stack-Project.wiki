@@ -55,13 +55,13 @@
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `following_id`    | integer   | not null, indexed, foreign key |
 | `follower_id`     | integer   | not null, indexed, foreign key |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `:user_id
++ index on `:following_id
 + index on `:follower_id
-+ add_index :follows, :user_id
++ add_index :follows, :following_id
 + add_index :follows, :follower_id
-+ add_index :follows, [:user_id, :follower_id], unique: true
++ add_index :follows, [:following_id, :follower_id], unique: true
