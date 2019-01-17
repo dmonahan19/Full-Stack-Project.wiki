@@ -41,7 +41,7 @@
 + `user_id` references `users`  
 + index on `:user_id, unique: true`
 
-## `PinBoards`
+## `board_pins`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `pin_id`          | integer   | not null, indexed, foreign key |
