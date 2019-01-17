@@ -49,12 +49,13 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ add_index :PinBoard, :pin_id
-+ add_index :PinBoard, :board_id
++ add_index :board_pins, :pin_id
++ add_index :board_pins, :board_id
 
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
 | `following_type`  | string    | foreign key                    |
 | `following_id`    | integer   | foreign key                    |
 | `user_id`         | integer   | not null, indexed, foreign key |           
