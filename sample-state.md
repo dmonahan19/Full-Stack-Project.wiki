@@ -6,7 +6,8 @@
         id: 1,
         title: “love this outfit”,
         description: "this is a perfect outfit for winter",
-        image_url: "www.myfavoritecloset.com",
+        pin_url: "winter.jpg"
+        website_url: "www.myfavoritecloset.com",
         boardIds: [1, 2],
         userIds: [11,25] (not sure if I need),
       },
@@ -14,7 +15,8 @@
         id: 2,
         title: “pasta recipe”,
         description: "easy and quick recipe for those who love cooking ",
-        image_url: "www.yummypasta.com",
+        pin_url: "pasta.jpg"
+        website_url: "www.yummyfood.com",
         boardIds: [3],
         usersIds: [25],
       },
@@ -22,7 +24,8 @@
         id: 3,
         title: “best eyeshadow”,
         description: "i love smokey eyes",
-        image_url: "www.makeuplover.com",
+        pin_url: "eyeshadow.jpg"
+        website_url: "www.makeuplover.com"
         boardIds: [1,3],
         usersIds: [11,25],
       }, 
@@ -54,16 +57,20 @@
         username: "fashion_chic",
         savedPinsids: [1, 3],
         createdBoardsids: [1,2],
-        followers: [25]
-        following: []
+        followers: [25],
+        following: [],
+        profile_pic_url: summer.jpg
+
       },
       25: {
         id: 25,
         username: "food_lover",
         savedPinsids: [3],
         createdBoardsids: [2],
-        followers: [11]
-        following: []      }
+        followers: [11],
+        following: [],
+        profile_pic_url: vaction.jpg      
+      }
     }
   },
   ui: {
