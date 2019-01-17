@@ -20,7 +20,7 @@
 | `title`              | string    |                                |
 | `description`        | text      |                                |
 | `pin_url`            | string    | not null                       |
-| `url`                | string    |                                |   
+| `website_url`        | string    |                                |   
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
