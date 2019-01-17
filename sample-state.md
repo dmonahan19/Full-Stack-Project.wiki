@@ -70,7 +70,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect email/password combination"],
     PinForm: ["your must upload a photo"],
   },
   session: { currentUserId: 25 }
