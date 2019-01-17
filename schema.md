@@ -22,29 +22,35 @@
 | `pin_url`            | string    | not null                       |
 | `url`                | string    |                                |   
 | `user_id`            | integer   | not null, indexed, foreign key |
-| `board_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
-+ `board_id` references `board`
 + index on `user_id`
-+ index on `board_id`
+
   
 ## `boards`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `pin_id`          | integer   | not null, indexed, foreign key | 
 | `title`           | string    | not null                       |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `pin_id` references `pin`
 + index on `:user_id, unique: true`
-+ index on `:pin_id
+
+## `joinsPinsAndBoards`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `pin_id`          | integer   | not null, indexed, foreign key |
+| `board_id`        | integer   | not null, indexed, foreign key |           
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ add_index :follows, :pin_id
++ add_index :follows, :board_id
 
 ## `follows`
 | column name       | data type | details                        |
