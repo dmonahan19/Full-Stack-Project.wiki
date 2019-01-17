@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     pins: {
@@ -5,47 +6,46 @@
         id: 1,
         title: “love this outfit”,
         description: "this is a perfect outfit for winter",
-        image_url: "www.myfavoritecloset.com"
-        boardIds: [1, 2]
-        userIds: [11,25] (not sure if I need)
+        image_url: "www.myfavoritecloset.com",
+        boardIds: [1, 2],
+        userIds: [11,25] (not sure if I need),
       },
       2: {
         id: 2,
         title: “pasta recipe”,
         description: "easy and quick recipe for those who love cooking ",
-        image_url: "www.yummypasta.com"
-        boardIds: [3]
-        usersIds: [25]
+        image_url: "www.yummypasta.com",
+        boardIds: [3],
+        usersIds: [25],
       },
       3: {
         id: 3,
         title: “best eyeshadow”,
         description: "i love smokey eyes",
-        image_url: "www.makeuplover.com"
-        boardIds: [1,3]
-        usersIds: [11,25]
+        image_url: "www.makeuplover.com",
+        boardIds: [1,3],
+        usersIds: [11,25],
       }, 
     boards: {
       1: {
         id: 1,
         title: “Fashion”,
         description: "fashion trends of 2019",
-        pinIds: [1, 3]
+        pinIds: [1, 3],
         user_id: [11] 
       },
       2: {
         id: 2,
         title: “Food”,
         description: "all my favorite recipies",
-        pinIds: [2]
+        pinIds: [2],
         user_id: [11]      
       },
       3: {
         id: 3,
         title: “best eyeshadow”,
         description: "i love smokey eyes",
-        image_url: "www.makeuplover.com"
-        boardIds: [1,3]
+        boardIds: [1,3],
         user_id: [25]
       },    
    users: {
