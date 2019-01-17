@@ -55,13 +55,13 @@
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
+| `following_type
 | `following_id`    | integer   | not null, indexed, foreign key |
-| `follower_id`     | integer   | not null, indexed, foreign key |           
+| `user_id`         | integer   | not null, indexed, foreign key |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `:following_id
 + index on `:follower_id
-+ add_index :follows, :following_id
-+ add_index :follows, :follower_id
-+ add_index :follows, [:following_id, :follower_id], unique: true
+following type and followingid are polymorphic association
++ add_index :follows, [:following_id, :following_type, :user_id], unique: true
