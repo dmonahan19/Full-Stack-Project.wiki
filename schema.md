@@ -10,8 +10,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ add_index: users, `email, unique: true`
-+ add_index: :users,`session_token, unique: true`
++ add_index :users, `email, unique: true`
++ add_index :users,`session_token, unique: true`
   
 ## `pins`
 | column name          | data type | details                        |
@@ -26,7 +26,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
-+ add_index: :pins, `user_id`
++ add_index :pins, `user_id`
 
   
 ## `boards`
@@ -65,6 +65,6 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`
-+ add_index: :follows, :user_id
++ add_index :follows, :user_id
 + following_type and following_id are polymorphic association
 + add_index :follows, [:following_id, :following_type, :user_id], unique: true
