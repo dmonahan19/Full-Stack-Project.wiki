@@ -1,7 +1,7 @@
 ```js
 {
   entities: {
-    pins: {
+    items: {
       1: {
         id: 1,
         title: “love this outfit”,
@@ -9,7 +9,7 @@
         pin_url: "winter.jpg"
         website_url: "www.myfavoritecloset.com",
         boardIds: [1, 2],
-        userIds: [11,25] (not sure if I need),
+        userIds: [11,25],
       },
       2: {
         id: 2,
@@ -55,7 +55,6 @@
       11: {
         id: 11,
         username: "fashion_chic",
-        savedPinsids: [1, 3],
         createdBoardsids: [1,2],
         followers: [25],
         following: [],
@@ -65,7 +64,6 @@
       25: {
         id: 25,
         username: "food_lover",
-        savedPinsids: [3],
         createdBoardsids: [2],
         followers: [11],
         following: [],
