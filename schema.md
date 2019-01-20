@@ -51,18 +51,18 @@
 + `user_id` references `users`  
 + add_index :boards,`:user_id`
 
-## `user_boards`
+## `board_pins`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `pin_id`          | integer   | not null, indexed, foreign key |
 | `board_id`        | integer   | not null, indexed, foreign key |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `user`  
-+ `board_id` references `boards`  
-+ add_index :user_boards, :user_id
-+ add_index :user_boards, :board_id
++ `pin_id` references `pin`  
++ `board_id` references `board`  
++ add_index :board_pins, :pin_id
++ add_index :board_pins, :board_id
 
 ## `follows`
 | column name       | data type | details                        |
