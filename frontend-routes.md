@@ -21,18 +21,18 @@ The following routes, defined in `App`, will render components under `NavBar` (i
   + `BoardIndexByUser (when you actually click on the board link on your profile you see all your 
      boards)`
   + `BoardForm(create)`
-+ `/users/:userId/boardtitle`
++ `/boards/:boardId`
   + `BoardShow`(needs to show all the pins on the specific board)`
   + BoardForm(edit)
   + PinForm(edit)
 + `/users/:userId/pins`
   + `ProfileComponent`
   + `PinIndexByUser`(shows all of the users pins)
-+ `/pins/pinId`
++ `/pins/:pinId`
   + `PinShow`(shows the one pin the user clicks on)
-+ `/pin-builder`
++ `/pin/new`
   + `PinForm(create)
 + `/users/:followers/pins`
   + `followersIndex`(shows all of the users followers)
 + `/users/:following
-  + `followeingIndex`(shows all of the users followers)
+  + `followingIndex`(shows all of the users followers)
