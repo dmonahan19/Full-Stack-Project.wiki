@@ -14,14 +14,16 @@
 + add_index :users,`session_token, unique: true`
 
 ## `Items`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `image_url`          | string    |                                |   
-| `url`                | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-  
+| column name          | data type | details                |
+|:---------------------|:---------:|:-----------------------|
+| `id`                 | integer   | not null, primary key  |        
+| `image_url`          | string    | not null, indexed      |
+| `website_url`        | integer   |                        |
+| `created_at`         | datetime  | not null               |       
+| `updated_at`         | datetime  | not null               |        
+
++ add_index :items, `image_url`
+
 ## `pins`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -34,8 +36,8 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
-+ add_index :pins, `user_id`
-
++ add_index :pins, `item_id`
++ add_index :pins, `board_id`
   
 ## `boards`
 | column name       | data type | details                        |
@@ -47,7 +49,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ add_index :boards,`:user_id, unique: true`
++ add_index :boards,`:user_id`
 
 ## `user_boards`
 | column name       | data type | details                        |
@@ -57,17 +59,17 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `pin_id` references `pins`  
++ `user_id` references `user`  
 + `board_id` references `boards`  
-+ add_index :board_pins, :pin_id
-+ add_index :board_pins, :board_id
++ add_index :user_boards, :user_id
++ add_index :user_boards, :board_id
 
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `following_type`  | string    | foreign key                    |
-| `following_id`    | integer   | foreign key                    |
+| `following_type`  | string    | not null, indexed              |
+| `following_id`    | integer   | not null, indexed, foreign key |
 | `user_id`         | integer   | not null, indexed, foreign key |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
