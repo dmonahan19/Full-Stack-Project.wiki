@@ -30,5 +30,5 @@
 
 
 ### `Follow`(not sure about how exactly to do this one)
-+ `POST /api/:following_id/follows/:following_type` - like a board/user
-+ `DELETE /api/:following_id/follows/:following_type` - unlike a board/user
++ `POST /api/follows/:following_id/:following_type` - like a board/user
++ `DELETE /api/follows/:following_id/:following_type` - unlike a board/user
