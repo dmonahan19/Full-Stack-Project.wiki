@@ -35,21 +35,27 @@
         title: “Fashion”,
         description: "fashion trends of 2019",
         pinIds: [1, 3],
-        user_id: [11] 
+        user_id: [11],
+        followers: [11],
+        following: [],
       },
       2: {
         id: 2,
         title: “Food”,
         description: "all my favorite recipies",
         pinIds: [2],
-        user_id: [11]      
+        user_id: [11], 
+        followers: [11],
+        following: [],      
       },
       3: {
         id: 3,
         title: “best eyeshadow”,
         description: "i love smokey eyes",
         boardIds: [1,3],
-        user_id: [25]
+        user_id: [25],
+        followers: [11],
+        following: [],
       },    
    users: {
       11: {
