@@ -17,12 +17,10 @@
 | column name          | data type | details                |
 |:---------------------|:---------:|:-----------------------|
 | `id`                 | integer   | not null, primary key  |        
-| `image_url`          | string    | not null, indexed      |
 | `website_url`        | integer   |                        |
 | `created_at`         | datetime  | not null               |       
 | `updated_at`         | datetime  | not null               |        
 
-+ add_index :items, `image_url`
 
 ## `pins`
 | column name          | data type | details                        |
@@ -35,7 +33,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `user_id` references `users`
++ `board_id` references `board`
++ `item_id` references `item`
 + add_index :pins, `item_id`
 + add_index :pins, `board_id`
   
@@ -51,18 +50,6 @@
 + `user_id` references `users`  
 + add_index :boards,`:user_id`
 
-## `board_pins`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `pin_id`          | integer   | not null, indexed, foreign key |
-| `board_id`        | integer   | not null, indexed, foreign key |           
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `pin_id` references `pin`  
-+ `board_id` references `board`  
-+ add_index :board_pins, :pin_id
-+ add_index :board_pins, :board_id
 
 ## `follows`
 | column name       | data type | details                        |
