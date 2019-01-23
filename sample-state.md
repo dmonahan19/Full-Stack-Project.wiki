@@ -37,7 +37,6 @@
         pinIds: [1, 3],
         user_id: [11],
         followers: [11],
-        following: [],
       },
       2: {
         id: 2,
@@ -45,8 +44,7 @@
         description: "all my favorite recipies",
         pinIds: [2],
         user_id: [11], 
-        followers: [11],
-        following: [],      
+        followers: [11],    
       },
       3: {
         id: 3,
@@ -55,7 +53,6 @@
         boardIds: [1,3],
         user_id: [25],
         followers: [11],
-        following: [],
       },    
    users: {
       11: {
