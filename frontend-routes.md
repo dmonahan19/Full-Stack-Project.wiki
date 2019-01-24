@@ -34,5 +34,7 @@ The following routes, defined in `App`, will render components under `NavBar` (i
   + `PinForm(create)
 + `/users/:followers/pins`
   + `followersIndex`(shows all of the users followers)
-+ `/users/:following
++ `/userId/:following
+  + `followingIndex`(shows all of the boards and users the user is following)
++ `/userId/:followers
   + `followingIndex`(shows all of the users followers)
